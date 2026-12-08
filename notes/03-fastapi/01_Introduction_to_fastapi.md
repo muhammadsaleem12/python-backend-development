@@ -33,7 +33,6 @@ async def root():
 # as of here i returned a dictionary i suppose, and the fastapi would automatically convert this to JSON, which is the main universal language of the API's
 
 
-I made changes and tried to see if it worked! however i came to know that i had to restart the server everytime, in order to the see the changes that i made.
 
 
 =====> This is the basic idea of how thing work with fastapi and running a server.

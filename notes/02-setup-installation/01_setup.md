@@ -165,7 +165,7 @@ This creates a basic API with one GET endpoint.
 From the project directory, run:
 
 ```bash
-fastapi dev main.py
+fastapi dev course-project/main.py
 ```
 
 FastAPI's development server will start locally.
