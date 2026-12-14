@@ -176,4 +176,4 @@ When we start working with databases, we'll learn how databases can generate IDs
 
 Also, remember that our posts are still stored in memory, so restarting the server will reset the list.
 
-**Key takeaway:** We've now connected our POST and GET operations. We can create posts, store them in memory, and retrieve them through our API.
+**Key takeaway:** We've now connected our POST and GET operations. We can create posts, store them in memory, and retrieve them through our API. 
