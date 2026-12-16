@@ -6,9 +6,9 @@ body:
   type: json
   content: "{\r
 
-    \    \"title\": \"Top beaches in florida\",\r
+    \    \"title\": \"Top Bay Areas in California\",\r
 
-    \    \"content\": \"Check out these awesome beaches\",\r
+    \    \"content\": \"Here are some of the most famous bays in California\",\r
 
     \    \"rating\": 5\r
 
