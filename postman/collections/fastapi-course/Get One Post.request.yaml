@@ -1,4 +1,4 @@
 $kind: http-request
-url: http://127.0.0.1:8000/posts/2
+url: http://127.0.0.1:8000/posts/5
 method: GET
 order: 3000
